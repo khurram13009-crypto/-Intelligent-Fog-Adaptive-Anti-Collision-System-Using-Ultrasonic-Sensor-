@@ -1,0 +1,78 @@
+ Road accidents in foggy conditions remain a critical safety issue, especially on highways where reduced 
+visibility increases reaction time and collision risk. Most vehicles in Pakistan lack advanced driver assistance 
+systems (ADAS) due to high cost. 
+Current low-cost systems rely on fixed thresholds for collision detection, which are non-adaptive to varying 
+vehicle speed, fog density, and environmental conditions. These systems cannot predict collision risk 
+dynamically. 
+There is a need for a low-cost, intelligent, and adaptive anti-collision system that integrates: 
+• Machine Learning for predictive collision assessment  
+• Fog computing for real-time processing 
+• Cloud logging for remote monitoring and data-driven improvements 
+• GPS-based vehicle tracking to calculate speed and record location 
+ 
+This integration can enhance road safety, enable intelligent alerts, and provide actionable geospatial insights. 
+3. Objectives   - Design and deploy a low-cost intelligent anti-collision system for existing vehicles, integrating 
+ultrasonic/radar sensors for real-time distance measurement and light sensors for fog density estimation. - Implement GPS-based speed measurement and location tracking to provide geospatial awareness and 
+enhance predictive analysis. - Develop and deploy a Machine Learning regression model on a Fog Computing layer for real-time collision 
+probability prediction and low-latency decision-making. - Enable cloud logging and risk classification (Safe, Warning, Danger) for remote monitoring, data-driven 
+improvements, and adaptive vehicle safety management.
+4. Scope   
+The project focuses on designing a low-cost, intelligent anti-collision system that can be retrofitted 
+to existing vehicles. Its scope includes: 
+• Adaptive collision prediction in low-visibility environments using ML, fog computing, and 
+cloud-based logging. 
+• Real-time monitoring of vehicle speed and GPS-based location tracking to improve 
+situational awareness and enable geospatial analytics. 
+• Integration of low-cost sensors (ultrasonic, radar, light) for distance measurement and fog 
+density estimation. 
+• Deployment of a Fog Computing layer for intelligent, low-latency processing at the edge. 
+• Cloud-based data analytics for historical tracking, model improvement, and remote 
+monitoring. 
+• Risk classification system to provide actionable alerts: Safe, Warning, or Danger.
+5. Proposed Methodology   
+Phase 1: Requirement Analysis 
+• Identify accident scenarios in foggy conditions 
+• Define functional and non-functional system requirements 
+• Set performance metrics for accuracy, latency, and reliability 
+Phase 2: Hardware Integration 
+• Connect ultrasonic/radar sensors to ESP32 for obstacle detection 
+• Integrate light sensor for fog estimation 
+• Integrate NEO-6M GPS for speed measurement and location tracking 
+• Validate sensor and GPS data accuracy 
+Phase 3: Data Collection 
+• Collect a dataset containing: 
+o Distance to obstacles 
+o Vehicle speed (GPS) 
+o Fog density (light intensity) 
+o Vehicle location (latitude/longitude) 
+o Collision outcome or risk label 
+Phase 4: Machine Learning Model Development 
+• Develop regression-based ML models (Linear Regression / Decision Tree) 
+• Predict collision probability using distance, speed, and fog level 
+• Train, test, and validate model performance using Python & Scikit-learn 
+Phase 5: Fog Layer Deployment 
+• Deploy trained ML model on Raspberry Pi / PC 
+• Perform real-time inference for collision probability and risk classification 
+Phase 6: Cloud Logging & Analytics 
+• Transmit sensor and GPS data to cloud server (Firebase / AWS / Thingspeak) 
+• Store historical data for monitoring and model refinement 
+• Enable geospatial analytics to visualize vehicle movement and safety zones 
+Phase 7: Testing & Validation 
+• Test system in simulated fog conditions 
+• Compare ML-based predictions with threshold-based systems 
+• Evaluate improvements in accuracy, latency, and actionable alerts
+6. Resources Involved   
+ Hardware: 
+• ESP32 microcontroller 
+• Ultrasonic Sensor (HC-SR04) 
+• Radar Sensor (optional) 
+• Light Sensor (for fog density estimation) 
+• NEO-6M GPS module 
+• Raspberry Pi or PC (Fog Computing Layer) 
+• Actuators: Buzzer, LEDs, OLED/LCD display 
+Software & Tools: 
+• Python (Scikit-learn, Pandas, NumPy, Matplotlib) 
+• Arduino IDE for ESP32 programming 
+• Raspberry Pi OS / Python environment 
+• Cloud platforms: Firebase, AWS, or Thingspeak for data logging 
+• Simulation tools for testing environmental scenarios
